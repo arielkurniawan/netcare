@@ -1,0 +1,21 @@
+CARA MENJALANKAN NETCARE (XAMPP)
+
+1. Install XAMPP, buka XAMPP Control Panel, klik Start pada Apache dan MySQL.
+2. Salin folder "netcare" ke C:\xampp\htdocs\
+3. Buka browser: http://localhost/netcare/
+   Database "netcare" dan tabelnya dibuat otomatis, tidak perlu import.
+
+Jangan membuka index.html dengan klik dua kali; database tidak akan tersambung.
+
+Login admin : admin@netcare.com / admin123  (ubah di config.php)
+Pelanggan   : CUST-001 / RZK-4821
+
+Melihat isi database: http://localhost/phpmyadmin -> netcare
+
+MEMBUKA DARI HP (WiFi yang sama)
+Cari IP laptop (perintah: ipconfig), lalu buka http://IP-LAPTOP/netcare/ di HP.
+
+ONLINE
+Perlu hosting yang mendukung PHP + MySQL (Netlify, Vercel, GitHub Pages tidak bisa).
+Upload semua file, buat database di panel hosting, isi config.php, aktifkan HTTPS,
+dan ganti password admin serta password pelanggan contoh.
